@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marco Nashaat Youssef | Data Analyst</title>
+<meta name="description" content="Data analyst in Cairo. SQL, Metabase and Power BI: dashboard refactoring, report automation and root cause analysis.">
+<meta property="og:title" content="Marco Nashaat Youssef | Data Analyst">
+<meta property="og:description" content="SQL, Metabase and Power BI projects, teaching and resume.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23182a63'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' text-anchor='middle' fill='white'%3EMN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2f5f9;--surface:#fff;--ink:#152042;--muted:#4d5876;--line:#d5dce8;--blue:#2747c7;--navy:#182a63;--green:#12704f;--amber:#8f5600}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 18px/1.6 "Source Sans 3",Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",Inter,system-ui,sans-serif;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.1rem,4.6vw,3.5rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,3vw,2.2rem);margin-bottom:28px}
+h3{font-size:1.3rem}
+a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:24px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px}
+header strong{white-space:nowrap}
+nav{display:flex;gap:22px}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{text-decoration:underline}
+section{padding:72px 0}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-top:64px}
+.hero>*{min-width:0}
+.role{font-weight:600;color:var(--muted);margin-bottom:14px}
+.lede{margin:20px 0 28px;color:var(--muted);max-width:52ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;border:1.5px solid var(--navy);text-decoration:none;font-weight:600;color:var(--navy)}
+.btn.primary{background:var(--navy);color:#fff}
+.query{background:var(--navy);color:#e8edfb;border-radius:14px;overflow:hidden}
+.tabs{display:flex;gap:6px;padding:12px;border-bottom:1px solid #34477f}
+.tabs button{font:600 .95rem "Source Sans 3",Inter,sans-serif;background:none;border:0;color:#c5cff0;padding:6px 14px;border-radius:6px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--navy)}
+pre{font:13.5px/1.65 ui-monospace,SFMono-Regular,Menlo,"DejaVu Sans Mono",monospace;padding:18px 20px;overflow-x:auto;height:310px}
+pre b{color:#ffc978;font-weight:400}
+pre i{color:#8fe0bd;font-style:normal}
+.query p{padding:14px 20px 18px;border-top:1px solid #34477f;font-size:.95rem;color:#c5cff0}
+[hidden]{display:none!important}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:26px 0;gap:24px;list-style:none}
+.facts b{display:block;font:700 1.8rem "Bricolage Grotesque",Inter,sans-serif}
+.facts span{color:var(--muted)}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:32px;margin-bottom:22px}
+.case>p{color:var(--muted);margin-top:6px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:24px}
+.steps h4{font-size:1rem;padding-top:10px;border-top:3px solid var(--amber);margin-bottom:6px}
+.steps div:nth-child(2) h4{border-color:var(--blue)}
+.steps div:nth-child(3) h4{border-color:var(--green)}
+.stack{font-size:.95rem;font-weight:600;margin-top:22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.two .steps{grid-template-columns:1fr;gap:18px}
+dl>div{display:grid;grid-template-columns:220px 1fr;gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+dt{font-weight:700}
+dd{min-width:0}
+.meta{color:var(--muted);font-size:.95rem}
+.links{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.links .case{margin:0;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.links p{color:var(--muted);flex:1}
+.contact{background:var(--navy);color:#fff}
+.contact a{color:#fff}
+.contact .btn{border-color:#fff}
+.contact .btn.primary{background:#fff;color:var(--navy)}
+.contact p{margin-bottom:24px;max-width:56ch;color:#d5dcf5}
+.contact .more{margin:28px 0 0;display:flex;flex-wrap:wrap;gap:22px}
+.contact :focus-visible{outline-color:#fff}
+@media(max-width:860px){
+ .hero,.two,.links,.steps{grid-template-columns:1fr}
+ nav{display:none}
+ section{padding:52px 0}
+ dl>div{grid-template-columns:1fr;gap:4px}
+ .case{padding:22px}
+ .facts{grid-template-columns:1fr;gap:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<strong>Marco Nashaat Youssef</strong>
+<nav aria-label="Sections"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main>
+<section class="wrap hero">
+<div>
+<p class="role">Data analyst in Cairo, Egypt</p>
+<h1>I turn messy data logic into numbers teams can agree on.</h1>
+<p class="lede">I work in SQL, Metabase and Power BI to fix metric definitions, speed up dashboards, automate manual reporting and trace data problems to their root cause.</p>
+<div class="actions">
+<a class="btn primary" href="#projects">View projects</a>
+<!-- To update the resume, replace resume.pdf with a new file of the same name. -->
+<a class="btn" href="resume.pdf" download="Marco-Nashaat-Youssef-Resume.pdf">Download resume</a>
+</div>
+</div>
+<div class="query">
+<div class="tabs" role="group" aria-label="Compare the query before and after refactoring">
+<button type="button" aria-pressed="true" data-t="before">Before</button>
+<button type="button" aria-pressed="false" data-t="after">After refactoring</button>
+</div>
+<div id="before">
+<pre tabindex="0"><i>-- weekly completed bookings</i>
+SELECT DATE_TRUNC('week', b.created_at) AS week,
+       COUNT(DISTINCT b.id) AS completed
+FROM bookings b
+LEFT JOIN invoices i ON i.booking_id = b.id
+LEFT JOIN cancellations c ON c.booking_id = b.id
+<b>WHERE b.status IN ('active', 'ended')
+  AND b.is_test = FALSE
+  AND c.id IS NULL
+  AND i.status &lt;&gt; 'void'</b>
+GROUP BY 1;</pre>
+<p>The definition lives inside the query, and gets copied into every other one.</p>
+</div>
+<div id="after" hidden>
+<pre tabindex="0"><i>-- weekly completed bookings</i>
+SELECT DATE_TRUNC('week', created_at) AS week,
+       COUNT(*) AS completed
+FROM core_bookings
+<b>WHERE is_completed</b>
+GROUP BY 1;</pre>
+<p>The agreed definition lives once, in the core table. Every chart reads the same one.</p>
+</div>
+<p class="meta" style="color:#c5cff0;border:0;padding-top:0">Simplified illustration, not company code.</p>
+</div>
+</section>
+
+<div class="wrap">
+<ul class="facts">
+<li><b>50+</b><span>freelance data projects delivered on Khamsat</span></li>
+<li><b>5,600+</b><span>students enrolled in my SQL course on Udemy</span></li>
+<li><b>3 years</b><span>across freelance and startup analytics</span></li>
+</ul>
+</div>
+
+<section class="wrap" id="projects">
+<h2>Selected projects</h2>
+
+<article class="case">
+<h3>Rebuilding the Operations and CX KPI dashboard</h3>
+<p>Invygo</p>
+<div class="steps">
+<div><h4>The problem</h4><p>I inherited a dashboard with incorrect metric logic, duplicated queries and slow performance.</p></div>
+<div><h4>What I did</h4><p>Audited the existing definitions and agreed correct ones with stakeholders, edge cases included. Moved the complex logic into the core database tables, then rewrote the dashboard queries on top of them.</p></div>
+<div><h4>The result</h4><p>A faster dashboard with cleaner queries that are easier to read and maintain, built on agreed definitions.</p></div>
+</div>
+<p class="stack">SQL, data modeling, Metabase, stakeholder alignment</p>
+</article>
+
+<div class="two">
+<article class="case">
+<h3>Investigating incorrect invoices</h3>
+<p>Invygo</p>
+<div class="steps">
+<div><h4>The problem</h4><p>Some invoices were wrong, and the causes needed to be identified.</p></div>
+<div><h4>What I did</h4><p>Checked individual cases, assigned each to a potential root cause and sized every cause to show its impact.</p></div>
+<div><h4>The outcome</h4><p>Proposed solutions for software engineers to implement, grounded in the case analysis.</p></div>
+</div>
+<p class="stack">SQL, root cause analysis, impact sizing</p>
+</article>
+<article class="case">
+<h3>Automating payment status reporting</h3>
+<p>Invygo</p>
+<div class="steps">
+<div><h4>The problem</h4><p>Paid and pending invoices were checked by hand, one booking at a time.</p></div>
+<div><h4>What I did</h4><p>Synced the Operations team's booking lists from Google Sheets into the database and matched them against invoice data.</p></div>
+<div><h4>The result</h4><p>Replaced manual checks across hundreds of bookings, saving time and reducing human error.</p></div>
+</div>
+<p class="stack">SQL, Google Sheets, report automation</p>
+</article>
+</div>
+
+<article class="case">
+<h3>Client analytics and reporting</h3>
+<p>Freelance, Khamsat</p>
+<p>50+ projects for clients across multiple industries, from scoping to delivery: interactive Excel dashboards and Power BI reports for non-technical stakeholders, plus Power BI training for clients.</p>
+<p class="stack">Excel, Power BI, client communication</p>
+</article>
+</section>
+
+<section class="wrap" id="skills">
+<h2>Skills and tools</h2>
+<dl>
+<div><dt>SQL (advanced)</dt><dd>PostgreSQL and MySQL: joins, CTEs, window functions, query refactoring and optimization</dd></div>
+<div><dt>BI and reporting</dt><dd>Metabase, Power BI, Excel, Google Sheets</dd></div>
+<div><dt>Analysis</dt><dd>A/B testing, root cause analysis, KPI definition, report automation</dd></div>
+<div><dt>Programming</dt><dd>Python and R (fundamentals)</dd></div>
+<div><dt>Machine learning</dt><dd>Fundamentals</dd></div>
+</dl>
+</section>
+
+<section class="wrap" id="experience">
+<h2>Experience and education</h2>
+<dl>
+<div><dt>Data Analyst<br><span class="meta">Feb 2025 to Mar 2026</span></dt><dd><strong>Invygo</strong><br>Owned the Operations and Customer Experience dashboards, plus smaller supporting ones, and turned stakeholder requirements into SQL solutions.</dd></div>
+<div><dt>Freelance Data Analyst<br><span class="meta">Sep 2023 to present</span></dt><dd><strong>Khamsat, top-rated</strong><br>Data analysis and reporting projects for clients.</dd></div>
+<div><dt>Intern<br><span class="meta">Jul to Sep 2024</span></dt><dd><strong>B-Labs, Cairo</strong><br>Analytics training and business case projects. Mentors recognized my technical knowledge as the strongest in the applicant group.</dd></div>
+<div><dt>B.Sc. Communication Engineering<br><span class="meta">2018 to 2023</span></dt><dd><strong>Sohag University</strong></dd></div>
+</dl>
+</section>
+
+<section class="wrap" id="teaching">
+<h2>Teaching and content</h2>
+<div class="links">
+<article class="case">
+<h3>SQL Problem Solving for Interviews</h3>
+<p>A Udemy course that works through interview-style business problems, from basic queries to joins, window functions and subqueries.</p>
+<a class="btn" href="https://www.udemy.com/course/sql-problem-solving-for-interviews/" target="_blank" rel="noopener">View the Udemy course</a>
+</article>
+<article class="case">
+<h3>Data and Stuff</h3>
+<p>My YouTube channel on SQL for data analysts: problem walkthroughs that explain the reasoning behind each query.</p>
+<a class="btn" href="https://www.youtube.com/@data_and_stuff" target="_blank" rel="noopener">Watch on YouTube</a>
+</article>
+</div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+<section class="wrap">
+<h2>Let's talk</h2>
+<p>I'm open to data analyst opportunities. Email is a good place to start.</p>
+<div class="actions">
+<a class="btn primary" href="mailto:marco.eldehaby@gmail.com">marco.eldehaby@gmail.com</a>
+<a class="btn" href="tel:+201228331249">+20 122 833 1249</a>
+<a class="btn" href="https://www.linkedin.com/in/marco-nashaat" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+<p class="more">Freelance projects: <a href="https://khamsat.com/user/marco_nashaat" target="_blank" rel="noopener">Khamsat profile</a> <a href="https://www.fiverr.com/marco_nas" target="_blank" rel="noopener">Fiverr profile</a></p>
+</section>
+</footer>
+<script>
+document.querySelectorAll('.tabs button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.tabs button').forEach(function(o){
+      o.setAttribute('aria-pressed',o===b);
+      document.getElementById(o.dataset.t).hidden=o!==b;
+    });
+  });
+});
+</script>
+</body>
+</html>
